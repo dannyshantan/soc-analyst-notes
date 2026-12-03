@@ -28,6 +28,12 @@ Every investigation write-up follows the same format:
 - **Verdict:** true positive, false positive or benign, and why
 - **Next step:** close, escalate, or contain
 
+## Investigations
+
+| Date | Write-up | Skills |
+| --- | --- | --- |
+| 2026-12-03 | [VM networking & DNS traffic analysis](investigations/2026-12-03-vm-networking-dns/README.md) | `ip`, `nslookup`, `ping`, `tcpdump`, DNS decoding, NAT artefacts |
+
 ## Tools I'm learning
 
 Linux · Wireshark · Splunk · Elastic · MITRE ATT&CK · Python · SQL
